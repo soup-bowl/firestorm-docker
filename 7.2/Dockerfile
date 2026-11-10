@@ -6,7 +6,7 @@
 
 FROM ghcr.io/linuxserver/baseimage-selkies:ubuntunoble
 
-ARG VERSION=7.2.4.80712
+ARG VERSION=7.2.5.81788
 ARG EDITION=AVX2
 ARG SERVICE=OS
 

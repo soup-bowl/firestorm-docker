@@ -14,7 +14,7 @@ Run **[Firestorm Viewer][fs]** in a web-accessible Docker/Podman container, simi
 
 Version refers to the [Firestorm version](https://wiki.firestormviewer.org/downloads). **Tags outside of this are not updated**
 
-- [`edge`, `7`, `7.2`, `7.2.4.80712`](https://github.com/soup-bowl/firestorm-docker/blob/main/7.2/Dockerfile)
+- [`edge`, `7`, `7.2`, `7.2.5.81788`](https://github.com/soup-bowl/firestorm-docker/blob/main/7.2/Dockerfile)
 - [`7.1`, `7.1.13.78266`](https://github.com/soup-bowl/firestorm-docker/blob/main/7.1/Dockerfile)
 
 ## Quickstart
@@ -64,7 +64,7 @@ Versions are defined in [`versions.json`](/versions.json), in a similar style to
 1. Add or bump the entry in `versions.json` (the key is the `major.minor` line, `version` is the full Firestorm version).
 2. Run `./apply-templates.sh` to regenerate the `<version>/Dockerfile` files, and commit the result.
 
-The build workflow reads `versions.json` to decide what to build, and tags each image with its full version and `major.minor`. The newest version of each major also gets the major tag, and the newest overall gets `edge`. Run `./generate-matrix.sh` to preview the tags.
+The build workflow runs when `versions.json` changes, but only checks that the generated Dockerfiles are up to date; it does not commit them automatically. It reads `versions.json` to decide what to build, and tags each image with its full version and `major.minor`. The newest version of each major also gets the major tag, and the newest overall gets `edge`. Run `./generate-matrix.sh` to preview the tags.
 
 ## Run in the Cloud
 
